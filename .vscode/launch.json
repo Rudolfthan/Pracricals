@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/rudolftshivhase/Downloads/Pracricals/Practical3/Practical_3F0/Core/Inc",
+      "program": "/Users/rudolftshivhase/Downloads/Pracricals/Practical3/Practical_3F0/Core/Inc/build/Debug/outDebug"
+    }
+  ]
+}
